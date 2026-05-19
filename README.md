@@ -1,16 +1,83 @@
-# React + Vite
+# React Redux Product Management App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Redux Toolkit based product management application created as a practical  task.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User Authentication (Login/Register)
+- Redux Toolkit State Management
+- Fetch Products from API
+- Add Product
+- Delete Product
+- Protected Route
+- Responsive UI using Bootstrap
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React JS
+- Redux Toolkit
+- React Router DOM
+- Axios
+- Bootstrap
+- DummyJSON API
 
-## Expanding the ESLint configuration
+## API Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- https://dummyjson.com/auth/login
+- https://dummyjson.com/products
+
+## Login Credentials
+
+Username:
+emilys
+
+Password:
+emilyspass
+
+## Installation
+
+Clone repository:
+
+```bash
+git clone https://github.com/Poojanpatel2003/react-todoapp.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run project:
+
+```bash
+npm run dev
+```
+
+## Folder Structure
+
+```txt
+src/
+│
+├── app/
+├── features/
+│   ├── auth/
+│   └── products/
+├── pages/
+├── App.jsx
+└── main.jsx
+```
+
+## CRUD Operations
+
+- Create Product
+- Read Products
+- Delete Product
+
+## Notes
+
+DummyJSON is a mock API, so newly registered users are not permanently stored.
+
+## Author
+
+Poojan Patel
